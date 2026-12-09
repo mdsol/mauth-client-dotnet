@@ -1,5 +1,8 @@
 # Changes in Medidata.MAuth
 
+## v5.2.0
+- **[Core]** Fix high vulnerability issue with `Microsoft.AspNetCore.WebUtilities`
+  
 ## v5.1.9
 - **[Core]** Fix high vulnerability issue with `Microsoft.Extensions.Caching.Memory`
 - **[Owin]** Fix high vulnerability issue with `Microsoft.Owin`
