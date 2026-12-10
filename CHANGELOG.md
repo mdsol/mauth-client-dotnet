@@ -1,5 +1,8 @@
 # Changes in Medidata.MAuth
 
+## v5.2.1
+- **[Core]** Fix high vulnerability issue with `Microsoft.AspNetCore.WebUtilities` by updating `Microsoft.AspNetCore.Http.*` to `2.3.15`.
+
 ## v5.2.0
 - **[Core]** Fix high vulnerability issue with `Microsoft.AspNetCore.WebUtilities`
   
